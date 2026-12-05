@@ -1,0 +1,429 @@
+{
+  "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml",
+  "title": "Claude Blog",
+  "description": "Practical guidance, product updates, and best practices for building with Claude.",
+  "link": "https://claude.com/resources/articles",
+  "items": [
+    {
+      "title": "Containing AI agents with honeytokens",
+      "link": "https://www.anthropic.com/research/honeytokens",
+      "pubDate": "Thu, 03 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-03T00:00:00.000Z",
+      "content": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "contentSnippet": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Understanding the business value of Claude Code",
+      "link": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+      "pubDate": "Thu, 03 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-03T00:00:00.000Z",
+      "content": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
+      "contentSnippet": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Run Claude on premises via AWS AI Factories",
+      "link": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "pubDate": "Wed, 02 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-02T00:00:00.000Z",
+      "content": "Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.",
+      "contentSnippet": "Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "New ways to build with Claude on AWS",
+      "link": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+      "pubDate": "Wed, 02 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-02T00:00:00.000Z",
+      "content": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.",
+      "contentSnippet": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+      "link": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "pubDate": "Wed, 02 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-02T00:00:00.000Z",
+      "content": "Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.",
+      "contentSnippet": "Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Claude projects are now in beta on Team and Enterprise plans",
+      "link": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "content": "Start one conversation, and Claude runs the work in parallel threads.",
+      "contentSnippet": "Start one conversation, and Claude runs the work in parallel threads.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "content": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+      "contentSnippet": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Migrating our Messages API to Rust",
+      "link": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "pubDate": "Wed, 25 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-25T00:00:00.000Z",
+      "content": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
+      "contentSnippet": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+      "link": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "pubDate": "Tue, 24 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-24T00:00:00.000Z",
+      "content": "MCP servers can now ship skills, run tasks, and more with Claude",
+      "contentSnippet": "MCP servers can now ship skills, run tasks, and more with Claude",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Turn artifacts into Mac and Windows apps",
+      "link": "https://claude.com/resources/articles/install-as-app",
+      "pubDate": "Tue, 24 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-24T00:00:00.000Z",
+      "content": "Open the artifacts you use every day like any other app, and let them do more on your computer",
+      "contentSnippet": "Open the artifacts you use every day like any other app, and let them do more on your computer",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+      "link": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+      "pubDate": "Mon, 23 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-23T00:00:00.000Z",
+      "content": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+      "contentSnippet": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
+      "link": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
+      "pubDate": "Mon, 23 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-23T00:00:00.000Z",
+      "content": "Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
+      "contentSnippet": "Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing Claude Ship",
+      "link": "https://claude.com/resources/articles/introducing-claude-ship",
+      "pubDate": "Mon, 23 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-23T00:00:00.000Z",
+      "content": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
+      "contentSnippet": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "The enterprise guide to securing coding agents",
+      "link": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+      "pubDate": "Mon, 23 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-23T00:00:00.000Z",
+      "content": "How security and technical leaders can understand and bound risk as they scale Claude Code",
+      "contentSnippet": "How security and technical leaders can understand and bound risk as they scale Claude Code",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
+      "link": "https://claude.dev/blog/chaos-loop-claude-docs-launch/",
+      "pubDate": "Tue, 17 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-17T00:00:00.000Z",
+      "content": "How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.",
+      "contentSnippet": "How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Linked billing on the Claude Platform",
+      "link": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+      "pubDate": "Tue, 17 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-17T00:00:00.000Z",
+      "content": "Linked billing on the Claude Platform",
+      "contentSnippet": "Linked billing on the Claude Platform",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How the Claude Code team thinks about verification",
+      "link": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
+      "pubDate": "Mon, 16 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-16T00:00:00.000Z",
+      "content": "How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.",
+      "contentSnippet": "How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Building strong safety evaluations",
+      "link": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+      "pubDate": "Fri, 13 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-13T00:00:00.000Z",
+      "content": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
+      "contentSnippet": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "The Claude Tag guide for startups",
+      "link": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+      "pubDate": "Fri, 13 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-13T00:00:00.000Z",
+      "content": "How leading startups use Claude Tag to ship faster and scale operations",
+      "contentSnippet": "How leading startups use Claude Tag to ship faster and scale operations",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Building always-on agents",
+      "link": "https://claude.com/resources/articles/building-always-on-agents",
+      "pubDate": "Fri, 13 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-13T00:00:00.000Z",
+      "content": "Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.",
+      "contentSnippet": "Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
+      "link": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+      "pubDate": "Thu, 12 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-12T00:00:00.000Z",
+      "content": "Opus 5.5 is the default model in Claude on Pro, Max, Ultra, and Team plans. Here's how it compares with our other models, and how to get the most from it for knowledge work.",
+      "contentSnippet": "Opus 5.5 is the default model in Claude on Pro, Max, Ultra, and Team plans. Here's how it compares with our other models, and how to get the most from it for knowledge work.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Operate Claude Managed Agents inside your security perimeter",
+      "link": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+      "pubDate": "Thu, 12 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-12T00:00:00.000Z",
+      "content": "Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, credentials, and session history, and choose where requests to Claude are sent.",
+      "contentSnippet": "Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, credentials, and session history, and choose where requests to Claude are sent.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "J. Crew brings its signature approach to styling to life with Claude",
+      "link": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
+      "pubDate": "Thu, 12 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-12T00:00:00.000Z",
+      "content": "J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.",
+      "contentSnippet": "J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing Claude Meetings",
+      "link": "https://claude.com/resources/articles/claude-meetings",
+      "pubDate": "Thu, 12 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-12T00:00:00.000Z",
+      "content": "Add Claude to your video call and get the work started while you talk",
+      "contentSnippet": "Add Claude to your video call and get the work started while you talk",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing Claude for Manufacturing",
+      "link": "https://claude.com/resources/articles/claude-for-manufacturing",
+      "pubDate": "Thu, 12 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-12T00:00:00.000Z",
+      "content": "A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.",
+      "contentSnippet": "A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing Claude Whiteboards, Claude Sheets, and Claude Data",
+      "link": "https://claude.com/resources/articles/sheets-whiteboards-data",
+      "pubDate": "Tue, 10 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-10T00:00:00.000Z",
+      "content": "Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude.",
+      "contentSnippet": "Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
+      "link": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+      "pubDate": "Tue, 10 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-10T00:00:00.000Z",
+      "content": "Work at the speed of thought",
+      "contentSnippet": "Work at the speed of thought",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Your apps can now open in Claude, and Claude can work in them",
+      "link": "https://claude.com/resources/articles/interactive-connectors-full-tool",
+      "pubDate": "Tue, 10 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-10T00:00:00.000Z",
+      "content": "Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.",
+      "contentSnippet": "Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How Curative is building a national provider network with agents on Claude",
+      "link": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
+      "pubDate": "Tue, 10 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-10T00:00:00.000Z",
+      "content": "Curative’s deal-making agent negotiates 2,000+ provider contracts a week.",
+      "contentSnippet": "Curative’s deal-making agent negotiates 2,000+ provider contracts a week.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Claude can design electronic prototypes from start to finish",
+      "link": "https://www.anthropic.com/research/claude-electronics-design",
+      "pubDate": "Mon, 09 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-09T00:00:00.000Z",
+      "content": "We asked Claude to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. The prototypes worked without any fixes to their circuitry.",
+      "contentSnippet": "We asked Claude to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. The prototypes worked without any fixes to their circuitry.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-05T09:05:33.890Z"
+}

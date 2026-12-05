@@ -1,0 +1,163 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/daily/any",
+  "title": "Trending repositories on GitHub today · GitHub",
+  "description": "Trending repositories on GitHub today · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=daily&spoken_language_code=",
+  "items": [
+    {
+      "title": "mattpocock/skills",
+      "link": "https://github.com/mattpocock/skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/0b5317404caf80276b74e4f08959ff7ee32434e86e6901b3290f270d33e57672/mattpocock/skills\" referrerpolicy=\"no-referrer\"><br>Skills for Real Engineers. Straight from my .agents directory.<br><br>Language: Shell<br>Stars: 339882<br>Forks: 28774",
+      "contentSnippet": "Skills for Real Engineers. Straight from my .agents directory.\nLanguage: Shell\nStars: 339882\nForks: 28774",
+      "creator": "mattpocock",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "bitcoin/bitcoin",
+      "link": "https://github.com/bitcoin/bitcoin",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/ce3332061fb318c638c9e862dc716d8358241793a5bfb1cf6c14a8793cb01027/bitcoin/bitcoin\" referrerpolicy=\"no-referrer\"><br>Bitcoin Core integration/staging tree<br><br>Language: C++<br>Stars: 91139<br>Forks: 39573",
+      "contentSnippet": "Bitcoin Core integration/staging tree\nLanguage: C++\nStars: 91139\nForks: 39573",
+      "creator": "bitcoin",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc\" referrerpolicy=\"no-referrer\"><br>The Open Standard for Generative UI<br><br>Language: TypeScript<br>Stars: 17535<br>Forks: 1238",
+      "contentSnippet": "The Open Standard for Generative UI\nLanguage: TypeScript\nStars: 17535\nForks: 1238",
+      "creator": "thesysdev",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "andrewyng/openworker",
+      "link": "https://github.com/andrewyng/openworker",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/da033d5afac65f97cf03bab69a9ef423e4a081b2dee33251ab0813d00e819c3e/andrewyng/openworker\" referrerpolicy=\"no-referrer\"><br><br><br>Language: Python<br>Stars: 20573<br>Forks: 2997",
+      "contentSnippet": "Language: Python\nStars: 20573\nForks: 2997",
+      "creator": "andrewyng",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Universidade-Livre/ciencia-da-computacao",
+      "link": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/4afef8beee2105f613712224c502c6e5538c1264ac21339246152db45c83ae37/Universidade-Livre/ciencia-da-computacao\" referrerpolicy=\"no-referrer\"><br>🎓 Um caminho para a educação autodidata em Ciência da Computação!<br><br>Language: Unknown<br>Stars: 21372<br>Forks: 1770",
+      "contentSnippet": "🎓 Um caminho para a educação autodidata em Ciência da Computação!\nLanguage: Unknown\nStars: 21372\nForks: 1770",
+      "creator": "Universidade-Livre",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "ravindu644/Droidspaces-OSS",
+      "link": "https://github.com/ravindu644/Droidspaces-OSS",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/7eb4a48465ba3c4b22b26d3d01ff1765d2bb7892b0ba42d4090c959e45f3ef33/ravindu644/Droidspaces-OSS\" referrerpolicy=\"no-referrer\"><br>A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty<br><br>Language: Kotlin<br>Stars: 3222<br>Forks: 404",
+      "contentSnippet": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty\nLanguage: Kotlin\nStars: 3222\nForks: 404",
+      "creator": "ravindu644",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "BitterSecurity/Decepticon",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/da78371469d4094ce5bba6f7c55d78498861a19dd5db3f410996e420f90d26e2/BitterSecurity/Decepticon\" referrerpolicy=\"no-referrer\"><br>Autonomous Hacking Agent for Red Team<br><br>Language: Python<br>Stars: 7362<br>Forks: 1487",
+      "contentSnippet": "Autonomous Hacking Agent for Red Team\nLanguage: Python\nStars: 7362\nForks: 1487",
+      "creator": "BitterSecurity",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Infisical/infisical",
+      "link": "https://github.com/Infisical/infisical",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5\" referrerpolicy=\"no-referrer\"><br>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.<br><br>Language: TypeScript<br>Stars: 31532<br>Forks: 2618",
+      "contentSnippet": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\nLanguage: TypeScript\nStars: 31532\nForks: 2618",
+      "creator": "Infisical",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "cursor/plugins",
+      "link": "https://github.com/cursor/plugins",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://avatars.githubusercontent.com/u/126759922?s=400&amp;v=4\" referrerpolicy=\"no-referrer\"><br>Cursor plugin specification and official plugins<br><br>Language: TypeScript<br>Stars: 21749<br>Forks: 2674",
+      "contentSnippet": "Cursor plugin specification and official plugins\nLanguage: TypeScript\nStars: 21749\nForks: 2674",
+      "creator": "cursor",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/88e8c39c0918fc276b3c6de4605821170e343f8e3eb41249996d05b523382012/ChromeDevTools/chrome-devtools-mcp\" referrerpolicy=\"no-referrer\"><br>Chrome DevTools for coding agents<br><br>Language: TypeScript<br>Stars: 60733<br>Forks: 4948",
+      "contentSnippet": "Chrome DevTools for coding agents\nLanguage: TypeScript\nStars: 60733\nForks: 4948",
+      "creator": "ChromeDevTools",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "TauricResearch/TradingAgents",
+      "link": "https://github.com/TauricResearch/TradingAgents",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/909213664/8cfc671d-b54b-400e-beab-8ef0bbf39aa1\" referrerpolicy=\"no-referrer\"><br>TradingAgents: Towards Agentic Finance Research<br><br>Language: TypeScript<br>Stars: 125357<br>Forks: 23973",
+      "contentSnippet": "TradingAgents: Towards Agentic Finance Research\nLanguage: TypeScript\nStars: 125357\nForks: 23973",
+      "creator": "TauricResearch",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-05T09:05:41.898Z"
+}

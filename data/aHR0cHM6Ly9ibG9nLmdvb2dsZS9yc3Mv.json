@@ -1,0 +1,545 @@
+{
+  "sourceUrl": "https://blog.google/rss/",
+  "title": "News from Google",
+  "description": "News from Google",
+  "link": "https://blog.google/",
+  "items": [
+    {
+      "title": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
+      "link": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+      "pubDate": "Thu, 03 Dec 2026 18:30:00 +0000",
+      "isoDate": "2026-12-03T18:30:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_Googlebook_desktop.max-600x600.format-webp.webp\">Googlebook's December update boosts multitasking with smoother virtual desks, pinned sidebar folders, and Game Controls. See what's new.",
+      "contentSnippet": "Googlebook's December update boosts multitasking with smoother virtual desks, pinned sidebar folders, and Game Controls. See what's new.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Alexander Kuscher"
+        ],
+        "title": [
+          "Vice President, Product, Laptops & Tablets"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Try Pillowfort, an experimental game creation tool built with game creators",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "pubDate": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "isoDate": "2026-12-03T18:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp\">Pillowfort is an experimental canvas from Google Labs for building, iterating on and exporting playable 2D and 3D games.",
+      "contentSnippet": "Pillowfort is an experimental canvas from Google Labs for building, iterating on and exporting playable 2D and 3D games.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Elliott Breece"
+        ],
+        "title": [
+          "Product Manager"
+        ],
+        "department": [
+          "Google Labs"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "pubDate": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "isoDate": "2026-12-03T18:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "contentSnippet": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Trey Nguyen"
+        ],
+        "title": [
+          "Product Manager"
+        ],
+        "department": [
+          "Gemini API"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "pubDate": "Thu, 03 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-03T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026",
+      "contentSnippet": "Here are Google’s latest AI updates from November 2026",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "News from Google Team"
+        ],
+        "title": [
+          ""
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+      "link": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "pubDate": "Thu, 03 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-03T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.max-600x600.format-webp.webp\">Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
+      "contentSnippet": "Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Gaurav Mohta"
+        ],
+        "title": [
+          "Product Manager"
+        ],
+        "department": [
+          "Google Research"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "isoDate": "2026-12-03T14:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp\">See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "contentSnippet": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Sarah Armstrong"
+        ],
+        "title": [
+          "Contributor"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
+      "pubDate": "Thu, 03 Dec 2026 12:54:00 +0000",
+      "isoDate": "2026-12-03T12:54:00.000Z",
+      "content": "We've long said that the sooner organizations switch to post-quantum cryptography, the safer they’ll be. We’ve been championing this transition since 2015 — and we accel…",
+      "contentSnippet": "We've long said that the sooner organizations switch to post-quantum cryptography, the safer they’ll be. We’ve been championing this transition since 2015 — and we accel…",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Heather Adkins"
+        ],
+        "title": [
+          "VP, Security Engineering"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Stay ahead of culture with YouTube Insights.",
+      "link": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+      "pubDate": "Thu, 03 Dec 2026 09:26:00 +0000",
+      "isoDate": "2026-12-03T09:26:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp\">Uncover real-time trending content, creators, products, and metrics with YouTube Insights—the evolution of Insights Finder.",
+      "contentSnippet": "Uncover real-time trending content, creators, products, and metrics with YouTube Insights—the evolution of Insights Finder.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "pubDate": "Wed, 02 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-02T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__.max-600x600.format-webp.webp\">Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+      "contentSnippet": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Bo Li"
+        ],
+        "title": [
+          "Principal Research Scientist"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+      "pubDate": "Wed, 02 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-02T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/14_builders_hero.max-600x600.format-webp.webp\">See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more.",
+      "contentSnippet": "See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Lindsay Schneider"
+        ],
+        "title": [
+          "Contributor"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+      "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
+      "isoDate": "2026-12-02T16:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/691A1676.max-600x600.format-webp.webp\">Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+      "contentSnippet": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "6 tips to stay safe online and spot modern advertising scams",
+      "link": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
+      "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
+      "isoDate": "2026-12-02T16:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_copy.max-600x600.format-webp.webp\">Learn how to spot scam ads, verify advertisers’ identities, and outsmart bad actors with these online safety tips from Google.",
+      "contentSnippet": "Learn how to spot scam ads, verify advertisers’ identities, and outsmart bad actors with these online safety tips from Google.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Karen Courington"
+        ],
+        "title": [
+          "VP, Trust & Safety, Consumer"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "December Android Drop: Share moments with tap to share, video maker, and more",
+      "link": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+      "pubDate": "Tue, 01 Dec 2026 19:00:00 +0000",
+      "isoDate": "2026-12-01T19:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_VideoThumbnail_2096x1182.max-600x600.format-webp.webp\">Share photos with a tap, create polished videos, express yourself with 3D emoji, and more.",
+      "contentSnippet": "Share photos with a tap, create polished videos, express yourself with 3D emoji, and more.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Bjørn Kilburn"
+        ],
+        "title": [
+          "VP PM & UX Android"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "4 new updates in the Android 17 December release",
+      "link": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
+      "pubDate": "Tue, 01 Dec 2026 19:00:00 +0000",
+      "isoDate": "2026-12-01T19:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Header-A17-Dec-26-V8.max-600x600.format-webp.webp\">The Android 17 December release brings custom color hues, Auracast™ voice broadcast, and new security tools.",
+      "contentSnippet": "The Android 17 December release brings custom color hues, Auracast™ voice broadcast, and new security tools.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Bjørn Kilburn"
+        ],
+        "title": [
+          "VP PM & UX Android"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Create polished videos out of your everyday clips in Google Photos.",
+      "link": "https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/",
+      "pubDate": "Tue, 01 Dec 2026 19:00:00 +0000",
+      "isoDate": "2026-12-01T19:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp\">Turn everyday clips into polished highlight reels with the Google Photos video maker. Use smart beat-matching and curated templates. Create your video.",
+      "contentSnippet": "Turn everyday clips into polished highlight reels with the Google Photos video maker. Use smart beat-matching and curated templates. Create your video.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Luke Tristram"
+        ],
+        "title": [
+          "Senior Product Manager, Google Photos"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-01T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp\">CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+      "contentSnippet": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Shekoofeh Azizi"
+        ],
+        "title": [
+          "Senior Staff Research Scientist and Research Lead"
+        ],
+        "department": [
+          "Google DeepMind"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Look back at your year with YouTube Recap",
+      "link": "https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/",
+      "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-01T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp\">Explore your 2026 YouTube Recap for a personalized look at your top creators and viewing habits. See your year in review and get the details.",
+      "contentSnippet": "Explore your 2026 YouTube Recap for a personalized look at your top creators and viewing habits. See your year in review and get the details.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "YouTube’s 2026 end-of-year lists are here",
+      "link": "https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/",
+      "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-01T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp\">YouTube’s 2026 end-of-year lists highlight top trends like Grand Theft Auto VI and The Backrooms. Explore the full creator and song rankings here.",
+      "contentSnippet": "YouTube’s 2026 end-of-year lists highlight top trends like Grand Theft Auto VI and The Backrooms. Explore the full creator and song rankings here.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "4 artists debut works from our first Dataland residency",
+      "link": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+      "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-01T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00_Hero_Video_Thumbnail_2096x11.max-600x600.format-webp.webp\">Four artists debut new artworks in \"Plus Ultra\" at DATALAND, created through an AI residency with Google Arts & Culture.",
+      "contentSnippet": "Four artists debut new artworks in \"Plus Ultra\" at DATALAND, created through an AI residency with Google Arts & Culture.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Refik Anadol"
+        ],
+        "title": [
+          "Artist and Co-Founder, Dataland"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Ask Family Link makes managing parental controls easier",
+      "link": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
+      "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-01T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AskFamilyLink_thumbnail.max-600x600.format-webp.webp\">Ask Family Link helps parents manage controls, understand kids’ screen time, and get tailored guidance just by asking.",
+      "contentSnippet": "Ask Family Link helps parents manage controls, understand kids’ screen time, and get tailored guidance just by asking.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Mindy Brooks"
+        ],
+        "title": [
+          "VP, Product Management"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-05T09:05:34.150Z"
+}
